@@ -1,0 +1,198 @@
+Hackathon Discovery MVP Platform
+
+Goal:
+Design and build a Hackathon Discovery MVP Web Platform with consistent branding, typography, and modern UI/UX — inspired by Product Hunt, Devpost, AngelList, and Eventbrite. The result should be a mobile-first, lightweight, clean, and professional event-listing app with 5 core pages and a shared design system.
+
+🔥 Branding & Design System (Global)
+
+Typography: Sans-serif, geometric, modern (e.g., Inter, Poppins, IBM Plex Sans).
+
+Color Palette: Neutral base (white / #F9FAFB / light gray) + bold accent (blue #2563EB or teal #14B8A6) for CTAs and highlights.
+
+Layout: Mobile-first, responsive grid.
+
+Cards: Rounded corners (8–12px), soft shadows, subtle hover states.
+
+Buttons: Primary (accent color), Secondary (gray outline), same shape and radius site-wide.
+
+Navbar & Footer: Consistent across all pages. Navbar: logo left, nav links right. Footer: simple text + links.
+
+Icons: Outline style (Feather/Lucide).
+
+Accessibility: High-contrast text, ARIA labels, keyboard focus states.
+
+Performance: < 2s load time per page.
+
+🏠 Page A — Home / Event List (Must-Have)
+
+Goal: Show chronological list of upcoming hackathons.
+
+Layout Requirements:
+
+Header: Logo (left), Nav links (Home, Submit, Alerts).
+
+Filters (top horizontal bar):
+
+City dropdown
+
+Tag filter chips (AI, Fintech, Civic, etc.)
+
+Sort by Date
+
+Event Cards (mobile-first list):
+
+Title (bold, 16–18px)
+
+Date range + City (gray subtext)
+
+Tag badge
+
+Verified badge (if verified)
+
+One-line description (truncate after 80 chars)
+
+CTA Buttons: Register (primary), Details (secondary link)
+
+Pagination: Infinite scroll or “Load more” button.
+
+Acceptance:
+
+Page loads < 2s for 10 items
+
+Filters and sorting work correctly
+
+Register opens new tab
+
+📄 Page B — Event Detail (Must-Have)
+
+Goal: Show full event info with clear CTAs.
+
+Layout Requirements:
+
+Title (20–24px, bold)
+
+Organizer name + website (clickable)
+
+Date & Time (calendar icon)
+
+Venue + format (online/offline/hybrid)
+
+Tags and prize info (if available)
+
+Description (expandable)
+
+Verified badge
+
+Contact email (optional)
+
+Source URL + Registration URL (clickable, open new tab)
+
+CTA Buttons: Register Now (primary), Report Issue (secondary)
+
+📝 Page C — Submit Event (Must-Have)
+
+Goal: Public form for new event submissions.
+
+Layout Requirements:
+
+Fields:
+
+Title (required)
+
+Organizer Name (required)
+
+Start/End Date + Time (required)
+
+City (required)
+
+Registration or Source URL (required, URL validated)
+
+Contact Email (optional)
+
+Short Description (max 300 chars)
+
+Tags (comma-separated)
+
+Upload Logo (optional)
+
+Spam Protection: reCAPTCHA or hCaptcha
+
+Submit Button (primary)
+
+Success State: “✅ Thanks — pending moderation” + email confirmation if provided
+
+🔐 Page D — Admin Panel (Must-Have)
+
+Goal: Minimal moderation system for submitted events.
+
+Layout Requirements:
+
+Login: Email + password or one-time token
+
+Dashboard:
+
+Tabs: Pending | All Events
+
+Pending Events Table: [Title, Organizer, Date, City, Status]
+
+Actions: Approve, Reject (with reason), Edit, Verify
+
+Bulk Actions: Checkbox + Toolbar
+
+Event Preview on Click
+
+Basic Logs: “Submitted by X on Y date”
+
+Acceptance:
+
+Approving adds event to home page instantly
+
+Verified events show badge on public site
+
+📧 Page E — Alerts / Newsletter (Must-Have)
+
+Goal: Let users subscribe to weekly digest or tag-based alerts.
+
+Layout Requirements:
+
+Form: Email input + multiselect chips (City/Tags)
+
+Submit → “You’re subscribed!” message
+
+Digest Email Template:
+
+Header (Logo)
+
+“This Week’s Hackathons” list (Title, Date, Register link)
+
+Footer: “Manage preferences / Unsubscribe”
+
+🧩 Global UX & Dev Notes
+
+Responsive First: Optimized for mobile, scales to desktop.
+
+Navigation: Sticky top navbar on scroll.
+
+Feedback: Clear loading states, validation errors, and success messages.
+
+State Management: Simple and minimal for MVP.
+
+Performance: Use lazy loading for event lists.
+
+Architecture Suggestion:
+
+Frontend: React / Next.js (preferred)
+
+Backend: Express.js or Replit DB / Supabase (for MVP)
+
+Styling: Tailwind CSS
+
+Deployment: Lightweight (Vercel / Replit hosting)
+
+✅ Deliverables for MVP:
+
+All 5 pages implemented with shared components.
+
+Fully responsive and functional front-to-back.
+
+Ready to iterate for future versions (user accounts, comments, richer admin tools).

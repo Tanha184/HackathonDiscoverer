@@ -1,0 +1,105 @@
+Here’s a sample structure of how you should fill the “events” model with 10 entries; I’ll include the 4 real ones, and 6 placeholders with what you need to fetch.
+
+[
+  {
+    "title": "Hackathon 2025 (CUST) – AI for Sustainable Future",
+    "organizer": "Capital University of Science & Technology",
+    "start_date": "2025-05-16",
+    "end_date": "2025-05-17",
+    "city": "Islamabad",
+    "registration_url": "https://hackathon.cust.edu.pk/registration",  // or exact reg page
+    "source_url": "https://hackathon.cust.edu.pk/",
+    "verified": true
+  },
+  {
+    "title": "ULEFUSA-UET Generative AI Training & Hackathon Summer 2025",
+    "organizer": "ULEFUSA & UET Lahore",
+    "start_date": "2025-06-22",
+    "end_date": "2025-07-31",
+    "city": "Lahore / Online",
+    "registration_url": "https://pakangels.com/ULEFUSAGen-AI",  
+    "source_url": "https://ulefusa.org/ulefusa-genai-cohort-2/",
+    "verified": true
+  },
+  {
+    "title": "Surge'25 – UMT Hackathon",
+    "organizer": "GDGoC UMT Lahore",
+    "start_date": "2025-10-15",
+    "end_date": "2025-10-16",
+    "city": "Lahore",
+    "registration_url": "https://gdg.community.dev/events/details/.../surge25/",
+    "source_url": "https://gdg.community.dev/events/details/google-gdg-on-campus-university-of-management-and-technology-lahore-pakistan-presents-surge25/",
+    "verified": true
+  },
+  {
+    "title": "RISC-V Hackathon Hub – UIT Karachi",
+    "organizer": "RISC-V APAC / MERL UIT",
+    "start_date": "2025-04-12",
+    "end_date": "2025-04-13",
+    "city": "Karachi",
+    "registration_url": "https://community.riscv.org/events/details/risc-v-international-risc-v-apac-presents-risc-v-hackathon-hub-karachi-pakistan/",
+    "source_url": "https://community.riscv.org/events/details/risc-v-international-risc-v-apac-presents-risc-v-hackathon-hub-karachi-pakistan/",
+    "verified": true
+  },
+  // placeholder entries — need missing data
+  {
+    "title": "Fintech Innovation Hackathon – Faysal Bank & Habib University",
+    "organizer": "Faysal Bank / Habib University",
+    "start_date": "TBD",
+    "end_date": "TBD",
+    "city": "Karachi",
+    "registration_url": "TBD",
+    "source_url": "https://www.nation.com.pk/.../fintech-innovation-hackathon",
+    "verified": false
+  },
+  {
+    "title": "CodeHack UET / local event",
+    "organizer": "UET Lahore",
+    "start_date": "TBD",
+    "end_date": "TBD",
+    "city": "Lahore",
+    "registration_url": "TBD",
+    "source_url": "social media / university bulletin",
+    "verified": false
+  },
+  {
+    "title": "AI Startup Hackathon – telco / corporate event",
+    "organizer": "Telco Inc.",
+    "start_date": "TBD",
+    "end_date": "TBD",
+    "city": "Islamabad",
+    "registration_url": "TBD",
+    "source_url": "company site / LinkedIn",
+    "verified": false
+  },
+  {
+    "title": "University Weekend Hackfest 2025",
+    "organizer": "University Club",
+    "start_date": "TBD",
+    "end_date": "TBD",
+    "city": "Lahore",
+    "registration_url": "TBD",
+    "source_url": "university event page",
+    "verified": false
+  },
+  {
+    "title": "GreenTech Hackathon – sustainability theme",
+    "organizer": "University / NGO",
+    "start_date": "TBD",
+    "end_date": "TBD",
+    "city": "Islamabad",
+    "registration_url": "TBD",
+    "source_url": "NGO site or Facebook event",
+    "verified": false
+  },
+  {
+    "title": "Open Innovation Hackathon 2025",
+    "organizer": "Corporate sponsor",
+    "start_date": "TBD",
+    "end_date": "TBD",
+    "city": "Multicity",
+    "registration_url": "TBD",
+    "source_url": "press release",
+    "verified": false
+  }
+]
